@@ -10,6 +10,12 @@
 /* Soft bubbling zoom animation for the offer headline and WhatsApp CTA */
 .offer-strip strong{
   display:inline-block;
+  padding:5px 11px;
+  border-radius:8px;
+  background:var(--lime);
+  color:var(--green);
+  border:1px solid var(--accent);
+  font-weight:900;
   transform-origin:center;
   animation:offerBubble 2.2s ease-in-out infinite;
 }
