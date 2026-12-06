@@ -6,3 +6,26 @@
 @media(max-width:430px){.cards{grid-template-columns:1fr}.service img{height:185px}.hero h1{font-size:37px}.trust{grid-template-columns:1fr;gap:12px}.trust div{border:0}}
 
 .offer-strip{width:min(1120px,92%);margin:18px auto 0;padding:17px 22px;border:1px solid var(--line);border-radius:13px;background:linear-gradient(110deg,#fff 0%,#eef1e8 100%);display:flex;align-items:center;justify-content:space-between;gap:18px;box-shadow:0 8px 24px #20251f0a}.offer-strip>div{display:flex;align-items:center;gap:13px;flex-wrap:wrap}.offer-strip strong{font:800 17px Manrope,sans-serif;color:var(--ink)}.offer-strip span:last-child{font-size:12px;color:var(--muted)}.offer-tag{font-size:9px!important;letter-spacing:.12em;font-weight:800;color:var(--green)!important;background:var(--lime);padding:6px 9px;border-radius:30px}.offer-btn{display:inline-flex;white-space:nowrap;background:var(--green);color:#fff;padding:11px 16px;border-radius:8px;font-size:12px;font-weight:800}.offer-btn:hover{filter:brightness(.9)}@media(max-width:600px){.offer-strip{align-items:flex-start;flex-direction:column;padding:16px}.offer-strip>div{gap:8px}.offer-strip strong{font-size:16px}.offer-btn{width:100%;justify-content:center}}
+
+/* Soft bubbling zoom animation for the offer headline and WhatsApp CTA */
+.offer-strip strong{
+  display:inline-block;
+  transform-origin:center;
+  animation:offerBubble 2.2s ease-in-out infinite;
+}
+.offer-strip .offer-btn{
+  transform-origin:center;
+  animation:offerButtonBubble 1.9s ease-in-out infinite;
+  box-shadow:0 5px 14px rgba(0,0,0,.12);
+}
+@keyframes offerBubble{
+  0%,100%{transform:scale(1)}
+  50%{transform:scale(1.055)}
+}
+@keyframes offerButtonBubble{
+  0%,100%{transform:scale(1);box-shadow:0 5px 14px rgba(0,0,0,.12)}
+  50%{transform:scale(1.075);box-shadow:0 9px 22px rgba(0,0,0,.2)}
+}
+@media(prefers-reduced-motion:reduce){
+  .offer-strip strong,.offer-strip .offer-btn{animation:none}
+}
