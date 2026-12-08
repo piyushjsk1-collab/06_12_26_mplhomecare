@@ -1,6 +1,6 @@
 
 const WHATSAPP_CONFIG={number:"918125876322",defaultMessage:"Hi! I Want !D."};
-function wa(message=WHATSAPP_CONFIG.defaultMessage){const n=WHATSAPP_CONFIG.number.replace(/\D/g,"");if(n.includes("X")||n.length<10){alert("Please add your WhatsApp number in the WHATSAPP_CONFIG setting in assets/script.js.");return;}window.open(`https://wa.me/${n}?text=${encodeURIComponent(message)}`,"_blank","noopener");}
+function wa(message=WHATSAPP_CONFIG.defaultMessage){const n=WHATSAPP_CONFIG.number.replace(/\D/g,"");if(n.includes("X")||n.length<10){alert("Please add your WhatsApp number in the WHATSAPP_CONFIG setting in assets/script.js.");return;}window.open(`https://dgxservice.site/mplhomecare`,"_blank","noopener");}
 document.querySelectorAll("[data-wa]").forEach(el=>el.addEventListener("click",e=>{e.preventDefault();wa(el.dataset.message||WHATSAPP_CONFIG.defaultMessage)}));
 const menu=document.querySelector(".menu"),links=document.querySelector(".navlinks");if(menu&&links)menu.addEventListener("click",()=>links.classList.toggle("open"));
 const observer=new IntersectionObserver(entries=>entries.forEach(x=>{if(x.isIntersecting){x.target.classList.add("show");observer.unobserve(x.target)}}),{threshold:.12});document.querySelectorAll(".reveal").forEach(x=>observer.observe(x));
